@@ -1,0 +1,393 @@
+2025-10-22 08:28:35,358 - Knowledge - INFO - Created shared MongoDB connection pool
+2025-10-22 08:28:35,695 - Knowledge - INFO - Starting Knowledge Graph processing with 50 threads
+2025-10-22 08:28:35,918 - Knowledge - INFO - Initial configuration: chunk_size=65536, max_cache_size=500
+2025-10-22 08:28:37,529 - Knowledge - INFO - load persisted knowledge: begin
+2025-10-22 08:28:37,722 - Knowledge - INFO - Loaded 0 files from persisted knowledge
+2025-10-22 08:28:37,923 - Knowledge - INFO - load persisted knowledge: end
+2025-10-22 08:28:38,121 - Knowledge - WARNING - No persisted knowledge found. Files will be queued during start()
+2025-10-22 08:28:38,325 - Knowledge - INFO - Redis support added with prefix knowledge:b8665rh:
+2025-10-22 08:28:38,667 - Knowledge - INFO - load persisted docinfo: begin
+2025-10-22 08:28:38,855 - Knowledge - INFO - load persisted docinfo: end
+2025-10-22 08:28:39,016 - Knowledge - INFO - Populating ingest queue with source files...
+2025-10-22 08:28:39,225 - Knowledge - INFO - Added 70 files from /app/data/T0031/21031/b8665rh/amazona-21031 to ingest queue
+2025-10-22 08:28:39,392 - Knowledge - INFO - Worker kw1 created using shared MongoDB connection pool
+2025-10-22 08:28:39,567 - Knowledge - INFO - knowledge worker kw1 start
+2025-10-22 08:28:39,569 - Knowledge - INFO - Worker kw2 created using shared MongoDB connection pool
+2025-10-22 08:28:39,812 - Knowledge - INFO - [kw1] Queue=70, InProgress=0, PendingWorkers=0/1, Completed=0/70 (0.0%)
+2025-10-22 08:28:39,924 - Knowledge - INFO - knowledge worker kw2 start
+2025-10-22 08:28:39,927 - Knowledge - INFO - Worker kw3 created using shared MongoDB connection pool
+2025-10-22 08:28:40,006 - Knowledge - INFO - Dynamic batch size: 40 for queue=70
+2025-10-22 08:28:40,150 - Knowledge - INFO - [kw2] Queue=70, InProgress=0, PendingWorkers=0/2, Completed=0/70 (0.0%)
+2025-10-22 08:28:40,257 - Knowledge - INFO - knowledge worker kw3 start
+2025-10-22 08:28:40,257 - Knowledge - INFO - Worker kw4 created using shared MongoDB connection pool
+2025-10-22 08:28:40,349 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/store.js
+2025-10-22 08:28:40,432 - Knowledge - INFO - Dynamic batch size: 20 for queue=70
+2025-10-22 08:28:40,534 - Knowledge - INFO - [kw3] Queue=30, InProgress=0, PendingWorkers=1/3, Completed=0/70 (0.0%)
+2025-10-22 08:28:40,653 - Knowledge - INFO - knowledge worker kw4 start
+2025-10-22 08:28:40,653 - Knowledge - INFO - Worker kw5 created using shared MongoDB connection pool
+2025-10-22 08:28:40,726 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/utils.js
+2025-10-22 08:28:40,824 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/SearchScreen.js
+2025-10-22 08:28:40,939 - Knowledge - INFO - Dynamic batch size: 20 for queue=30
+2025-10-22 08:28:41,027 - Knowledge - INFO - [kw4] Queue=10, InProgress=0, PendingWorkers=2/4, Completed=0/70 (0.0%)
+2025-10-22 08:28:41,120 - Knowledge - INFO - knowledge worker kw5 start
+2025-10-22 08:28:41,120 - Knowledge - INFO - Worker kw6 created using shared MongoDB connection pool
+2025-10-22 08:28:41,211 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/utils.js (ext=.js, size=487)
+2025-10-22 08:28:41,319 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/OrderHistoryScreen.js
+2025-10-22 08:28:41,402 - Knowledge - INFO - Worker kw3 processing /app/data/T0031/21031/b8665rh/amazona-21031/backend/models/orderModel.js
+2025-10-22 08:28:41,501 - Knowledge - INFO - Dynamic batch size: 10 for queue=10
+2025-10-22 08:28:41,752 - Knowledge - INFO - knowledge worker kw6 start
+2025-10-22 08:28:41,758 - Knowledge - INFO - Worker kw7 created using shared MongoDB connection pool
+2025-10-22 08:28:41,865 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/App.js
+2025-10-22 08:28:41,990 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/MapScreen.js
+2025-10-22 08:28:42,131 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/backend/models/orderModel.js (ext=.js, size=1556)
+2025-10-22 08:28:42,544 - Knowledge - INFO - knowledge worker kw7 start
+2025-10-22 08:28:42,544 - Knowledge - INFO - Worker kw8 created using shared MongoDB connection pool
+2025-10-22 08:28:42,636 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/CheckoutSteps.js
+2025-10-22 08:28:42,756 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/CartScreen.js
+2025-10-22 08:28:42,860 - Knowledge - INFO - Worker kw3 processing /app/data/T0031/21031/b8665rh/amazona-21031/backend/models/productModel.js
+2025-10-22 08:28:43,090 - Knowledge - INFO - knowledge worker kw8 start
+2025-10-22 08:28:43,090 - Knowledge - INFO - Worker kw9 created using shared MongoDB connection pool
+2025-10-22 08:28:43,181 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/CheckoutSteps.js (ext=.js, size=410)
+2025-10-22 08:28:43,268 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/SigninScreen.js
+2025-10-22 08:28:43,375 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/backend/models/productModel.js (ext=.js, size=958)
+2025-10-22 08:28:43,575 - Knowledge - INFO - knowledge worker kw9 start
+2025-10-22 08:28:43,575 - Knowledge - INFO - Worker kw10 created using shared MongoDB connection pool
+2025-10-22 08:28:43,678 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/Rating.js
+2025-10-22 08:28:43,779 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/ShippingAddressScreen.js
+2025-10-22 08:28:43,862 - Knowledge - INFO - Worker kw3 processing /app/data/T0031/21031/b8665rh/amazona-21031/backend/models/userModel.js
+2025-10-22 08:28:44,081 - Knowledge - INFO - knowledge worker kw10 start
+2025-10-22 08:28:44,081 - Knowledge - INFO - Worker kw11 created using shared MongoDB connection pool
+2025-10-22 08:28:44,205 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/Rating.js (ext=.js, size=1473)
+2025-10-22 08:28:44,317 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/OrderListScreen.js
+2025-10-22 08:28:44,437 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/backend/models/userModel.js (ext=.js, size=678)
+2025-10-22 08:28:44,622 - Knowledge - INFO - knowledge worker kw11 start
+2025-10-22 08:28:44,622 - Knowledge - INFO - Worker kw12 created using shared MongoDB connection pool
+2025-10-22 08:28:44,703 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/ChatBox.js
+2025-10-22 08:28:44,822 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/DashboardScreen.js
+2025-10-22 08:28:44,940 - Knowledge - INFO - Worker kw3 processing /app/data/T0031/21031/b8665rh/amazona-21031/backend/utils.js
+2025-10-22 08:28:45,149 - Knowledge - INFO - knowledge worker kw12 start
+2025-10-22 08:28:45,149 - Knowledge - INFO - Worker kw13 created using shared MongoDB connection pool
+2025-10-22 08:28:45,238 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/Product.js
+2025-10-22 08:28:45,329 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/OrderScreen.js
+2025-10-22 08:28:45,412 - Knowledge - INFO - Worker kw3 processing /app/data/T0031/21031/b8665rh/amazona-21031/backend/server.js
+2025-10-22 08:28:45,588 - Knowledge - INFO - knowledge worker kw13 start
+2025-10-22 08:28:45,589 - Knowledge - INFO - Worker kw14 created using shared MongoDB connection pool
+2025-10-22 08:28:45,689 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/Product.js (ext=.js, size=883)
+2025-10-22 08:28:45,791 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/index.css
+2025-10-22 08:28:45,898 - Knowledge - INFO - Worker kw3 processing /app/data/T0031/21031/b8665rh/amazona-21031/backend/data.js
+2025-10-22 08:28:46,137 - Knowledge - INFO - knowledge worker kw14 start
+2025-10-22 08:28:46,137 - Knowledge - INFO - Worker kw15 created using shared MongoDB connection pool
+2025-10-22 08:28:46,219 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/LoadingBox.js
+2025-10-22 08:28:46,302 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/index.css (ext=.css, size=7304)
+2025-10-22 08:28:46,435 - Knowledge - INFO - Worker kw3 processing /app/data/T0031/21031/b8665rh/amazona-21031/package.json
+2025-10-22 08:28:46,665 - Knowledge - INFO - knowledge worker kw15 start
+2025-10-22 08:28:46,665 - Knowledge - INFO - Worker kw16 created using shared MongoDB connection pool
+2025-10-22 08:28:46,775 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/LoadingBox.js (ext=.js, size=185)
+2025-10-22 08:28:46,890 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/package.json
+2025-10-22 08:28:47,002 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/package.json (ext=.json, size=960)
+2025-10-22 08:28:47,210 - Knowledge - INFO - knowledge worker kw16 start
+2025-10-22 08:28:47,211 - Knowledge - INFO - Worker kw17 created using shared MongoDB connection pool
+2025-10-22 08:28:47,302 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/SearchBox.js
+2025-10-22 08:28:47,376 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/package.json (ext=.json, size=1117)
+2025-10-22 08:28:47,483 - Knowledge - INFO - Worker kw3 processing /app/data/T0031/21031/b8665rh/amazona-21031/template/style.css
+2025-10-22 08:28:47,709 - Knowledge - INFO - knowledge worker kw17 start
+2025-10-22 08:28:47,709 - Knowledge - INFO - Worker kw18 created using shared MongoDB connection pool
+2025-10-22 08:28:47,792 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/SearchBox.js (ext=.js, size=683)
+2025-10-22 08:28:47,903 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/README.md
+2025-10-22 08:28:47,991 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/template/style.css (ext=.css, size=1408)
+2025-10-22 08:28:48,164 - Knowledge - INFO - knowledge worker kw18 start
+2025-10-22 08:28:48,164 - Knowledge - INFO - Worker kw19 created using shared MongoDB connection pool
+2025-10-22 08:28:48,233 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/SellerRoute.js
+2025-10-22 08:28:48,325 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/README.md (ext=.md, size=2884)
+2025-10-22 08:28:48,426 - Knowledge - INFO - Worker kw3 processing /app/data/T0031/21031/b8665rh/amazona-21031/template/index.html
+2025-10-22 08:28:48,660 - Knowledge - INFO - knowledge worker kw19 start
+2025-10-22 08:28:48,661 - Knowledge - INFO - Worker kw20 created using shared MongoDB connection pool
+2025-10-22 08:28:48,752 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/SellerRoute.js (ext=.js, size=365)
+2025-10-22 08:28:48,841 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/jsconfig.json
+2025-10-22 08:28:48,944 - Knowledge - INFO - Worker kw3 processing /app/data/T0031/21031/b8665rh/amazona-21031/README.md
+2025-10-22 08:28:49,132 - Knowledge - INFO - knowledge worker kw20 start
+2025-10-22 08:28:49,132 - Knowledge - INFO - Worker kw21 created using shared MongoDB connection pool
+2025-10-22 08:28:49,237 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/MessageBox.js
+2025-10-22 08:28:49,325 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/jsconfig.json (ext=.json, size=82)
+2025-10-22 08:28:49,419 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/README.md (ext=.md, size=14234)
+2025-10-22 08:28:49,597 - Knowledge - INFO - knowledge worker kw21 start
+2025-10-22 08:28:49,598 - Knowledge - INFO - Worker kw22 created using shared MongoDB connection pool
+2025-10-22 08:28:49,690 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/MessageBox.js (ext=.js, size=187)
+2025-10-22 08:28:49,799 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/public/index.html
+2025-10-22 08:28:50,116 - Knowledge - INFO - knowledge worker kw22 start
+2025-10-22 08:28:50,117 - Knowledge - INFO - Worker kw23 created using shared MongoDB connection pool
+2025-10-22 08:28:50,219 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/PrivateRoute.js
+2025-10-22 08:28:50,336 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/public/index.html (ext=.html, size=1857)
+2025-10-22 08:28:50,533 - Knowledge - INFO - knowledge worker kw23 start
+2025-10-22 08:28:50,533 - Knowledge - INFO - Worker kw24 created using shared MongoDB connection pool
+2025-10-22 08:28:50,622 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/PrivateRoute.js (ext=.js, size=346)
+2025-10-22 08:28:50,704 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/public/robots.txt
+2025-10-22 08:28:50,926 - Knowledge - INFO - knowledge worker kw24 start
+2025-10-22 08:28:50,926 - Knowledge - INFO - Worker kw25 created using shared MongoDB connection pool
+2025-10-22 08:28:51,025 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/AdminRoute.js
+2025-10-22 08:28:51,111 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/public/robots.txt (ext=.txt, size=67)
+2025-10-22 08:28:51,261 - Knowledge - INFO - knowledge worker kw25 start
+2025-10-22 08:28:51,261 - Knowledge - INFO - Worker kw26 created using shared MongoDB connection pool
+2025-10-22 08:28:51,353 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/AdminRoute.js (ext=.js, size=362)
+2025-10-22 08:28:51,432 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/public/manifest.json
+2025-10-22 08:28:51,642 - Knowledge - INFO - knowledge worker kw26 start
+2025-10-22 08:28:51,643 - Knowledge - INFO - Worker kw27 created using shared MongoDB connection pool
+2025-10-22 08:28:51,741 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/serviceWorker.js
+2025-10-22 08:28:51,866 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/public/manifest.json (ext=.json, size=492)
+2025-10-22 08:28:52,050 - Knowledge - INFO - knowledge worker kw27 start
+2025-10-22 08:28:52,051 - Knowledge - INFO - Worker kw28 created using shared MongoDB connection pool
+2025-10-22 08:28:52,149 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/actions/orderActions.js
+2025-10-22 08:28:52,258 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/backend/routers/orderRouter.js
+2025-10-22 08:28:52,454 - Knowledge - INFO - knowledge worker kw28 start
+2025-10-22 08:28:52,455 - Knowledge - INFO - Worker kw29 created using shared MongoDB connection pool
+2025-10-22 08:28:52,573 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/actions/cartActions.js
+2025-10-22 08:28:52,698 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/backend/routers/uploadRouter.js
+2025-10-22 08:28:52,886 - Knowledge - INFO - knowledge worker kw29 start
+2025-10-22 08:28:52,887 - Knowledge - INFO - Worker kw30 created using shared MongoDB connection pool
+2025-10-22 08:28:52,967 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/actions/cartActions.js (ext=.js, size=1537)
+2025-10-22 08:28:53,088 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/backend/routers/uploadRouter.js (ext=.js, size=486)
+2025-10-22 08:28:53,311 - Knowledge - INFO - knowledge worker kw30 start
+2025-10-22 08:28:53,394 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/actions/productActions.js
+2025-10-22 08:28:53,495 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/backend/routers/productRouter.js
+2025-10-22 08:28:53,708 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/actions/userActions.js
+2025-10-22 08:28:53,818 - Knowledge - INFO - Worker kw2 processing /app/data/T0031/21031/b8665rh/amazona-21031/backend/routers/userRouter.js
+2025-10-22 08:28:53,931 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/data.js
+2025-10-22 08:28:54,116 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/data.js (ext=.js, size=1644)
+2025-10-22 08:28:54,280 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/constants/orderConstants.js
+2025-10-22 08:28:54,440 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/constants/orderConstants.js (ext=.js, size=1625)
+2025-10-22 08:28:54,591 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/constants/cartConstants.js
+2025-10-22 08:28:54,936 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/constants/cartConstants.js (ext=.js, size=334)
+2025-10-22 08:28:55,000 - Knowledge - INFO - [LLM_CALL] Completed: index.html:chunk1, Duration: 2601ms, PromptTokens: 3558, CompletionTokens: 59, Cost: $0.00000
+2025-10-22 08:28:55,126 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/constants/productConstants.js
+2025-10-22 08:28:55,283 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/template/index.html
+2025-10-22 08:28:55,388 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/constants/productConstants.js (ext=.js, size=1640)
+2025-10-22 08:28:55,849 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/constants/userConstants.js
+2025-10-22 08:28:55,870 - Knowledge - INFO - [LLM_CALL] Completed: data.js:chunk1, Duration: 4181ms, PromptTokens: 5504, CompletionTokens: 179, Cost: $0.00000
+2025-10-22 08:28:56,044 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/constants/userConstants.js (ext=.js, size=1807)
+2025-10-22 08:28:56,134 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/backend/data.js
+2025-10-22 08:28:56,222 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/reducers/orderReducers.js
+2025-10-22 08:28:56,785 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/reducers/cartReducers.js
+2025-10-22 08:28:57,023 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/reducers/cartReducers.js (ext=.js, size=1272)
+2025-10-22 08:28:57,219 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/reducers/productReducers.js
+2025-10-22 08:28:57,381 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/reducers/userReducers.js
+2025-10-22 08:28:57,558 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/index.js
+2025-10-22 08:28:57,760 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/index.js (ext=.js, size=619)
+2025-10-22 08:28:57,913 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/UserEditScreen.js
+2025-10-22 08:28:58,121 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/RegisterScreen.js
+2025-10-22 08:28:58,337 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/SupportScreen.js
+2025-10-22 08:28:58,551 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/ProductListScreen.js
+2025-10-22 08:28:58,762 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/HomeScreen.js
+2025-10-22 08:28:58,992 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/ProfileScreen.js
+2025-10-22 08:28:59,184 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/PlaceOrderScreen.js
+2025-10-22 08:28:59,351 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/ProductScreen.js
+2025-10-22 08:28:59,527 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/SellerScreen.js
+2025-10-22 08:28:59,632 - Knowledge - INFO - [LLM_CALL] Completed: utils.js:chunk1, Duration: 9717ms, PromptTokens: 8166, CompletionTokens: 623, Cost: $0.00000
+2025-10-22 08:28:59,727 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/ProductEditScreen.js
+2025-10-22 08:28:59,825 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/backend/utils.js
+2025-10-22 08:28:59,960 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/PaymentMethodScreen.js
+2025-10-22 08:29:00,261 - Knowledge - INFO - Fast-tracked /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/PaymentMethodScreen.js (ext=.js, size=1849)
+2025-10-22 08:29:00,433 - Knowledge - INFO - Worker kw1 processing /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/UserListScreen.js
+2025-10-22 08:29:02,325 - Knowledge - INFO - [LLM_CALL] Completed: server.js:chunk1, Duration: 11477ms, PromptTokens: 10800, CompletionTokens: 1330, Cost: $0.00000
+2025-10-22 08:29:02,525 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/backend/server.js
+2025-10-22 08:29:02,820 - Knowledge - INFO - Processing batch of 10 files
+2025-10-22 08:29:03,051 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/backend/models/orderModel.js
+2025-10-22 08:29:03,240 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/backend/models/productModel.js
+2025-10-22 08:29:03,427 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/backend/models/userModel.js
+2025-10-22 08:29:03,620 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/backend/utils.js
+2025-10-22 08:29:03,824 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/backend/server.js
+2025-10-22 08:29:04,024 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/backend/data.js
+2025-10-22 08:29:04,233 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/package.json
+2025-10-22 08:29:04,452 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/template/style.css
+2025-10-22 08:29:04,671 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/template/index.html
+2025-10-22 08:29:04,846 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/README.md
+2025-10-22 08:29:05,820 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 288, Duration: 0ms
+2025-10-22 08:29:06,015 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 195ms
+2025-10-22 08:29:06,242 - Knowledge - INFO - Progress: 14.3% | Files: 10/70 | Rate: 0.33 files/sec | Queue: 0
+2025-10-22 08:29:13,863 - Knowledge - INFO - [LLM_CALL] Completed: OrderHistoryScreen.js:chunk1, Duration: 18577ms, PromptTokens: 12494, CompletionTokens: 1604, Cost: $0.00000
+2025-10-22 08:29:14,053 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/OrderHistoryScreen.js
+2025-10-22 08:29:15,284 - Knowledge - INFO - [LLM_CALL] Completed: ShippingAddressScreen.js:chunk1, Duration: 16358ms, PromptTokens: 15254, CompletionTokens: 1912, Cost: $0.00000
+2025-10-22 08:29:15,496 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/ShippingAddressScreen.js
+2025-10-22 08:29:16,529 - Knowledge - INFO - [LLM_CALL] Completed: SearchScreen.js:chunk1, Duration: 22496ms, PromptTokens: 18572, CompletionTokens: 2244, Cost: $0.00000
+2025-10-22 08:29:16,770 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/SearchScreen.js
+2025-10-22 08:29:18,018 - Knowledge - INFO - [LLM_CALL] Completed: DashboardScreen.js:chunk1, Duration: 17149ms, PromptTokens: 20674, CompletionTokens: 2490, Cost: $0.00000
+2025-10-22 08:29:18,232 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/DashboardScreen.js
+2025-10-22 08:29:19,354 - Knowledge - INFO - [LLM_CALL] Completed: OrderScreen.js:chunk1, Duration: 16813ms, PromptTokens: 24492, CompletionTokens: 2876, Cost: $0.00000
+2025-10-22 08:29:19,520 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/OrderScreen.js
+2025-10-22 08:29:19,870 - Knowledge - INFO - [LLM_CALL] Completed: CartScreen.js:chunk1, Duration: 22544ms, PromptTokens: 26790, CompletionTokens: 3190, Cost: $0.00000
+2025-10-22 08:29:20,053 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/CartScreen.js
+2025-10-22 08:29:20,794 - Knowledge - INFO - [LLM_CALL] Completed: userRouter.js:chunk1, Duration: 13190ms, PromptTokens: 29670, CompletionTokens: 3682, Cost: $0.00000
+2025-10-22 08:29:20,969 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/backend/routers/userRouter.js
+2025-10-22 08:29:21,787 - Knowledge - INFO - [LLM_CALL] Completed: SigninScreen.js:chunk1, Duration: 23666ms, PromptTokens: 31486, CompletionTokens: 4021, Cost: $0.00000
+2025-10-22 08:29:22,007 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/SigninScreen.js
+2025-10-22 08:29:22,663 - Knowledge - INFO - [LLM_CALL] Completed: MapScreen.js:chunk1, Duration: 26438ms, PromptTokens: 33970, CompletionTokens: 4647, Cost: $0.00000
+2025-10-22 08:29:22,881 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/MapScreen.js
+2025-10-22 08:29:23,673 - Knowledge - INFO - [LLM_CALL] Completed: productRouter.js:chunk1, Duration: 17658ms, PromptTokens: 37580, CompletionTokens: 5157, Cost: $0.00000
+2025-10-22 08:29:23,841 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/backend/routers/productRouter.js
+2025-10-22 08:29:24,662 - Knowledge - INFO - [LLM_CALL] Completed: OrderListScreen.js:chunk1, Duration: 24835ms, PromptTokens: 39778, CompletionTokens: 5421, Cost: $0.00000
+2025-10-22 08:29:24,853 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/OrderListScreen.js
+2025-10-22 08:29:25,231 - Knowledge - INFO - [LLM_CALL] Completed: orderRouter.js:chunk1, Duration: 20972ms, PromptTokens: 43016, CompletionTokens: 5964, Cost: $0.00000
+2025-10-22 08:29:25,458 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/backend/routers/orderRouter.js
+2025-10-22 08:29:25,802 - Knowledge - INFO - Processing batch of 20 files
+2025-10-22 08:29:26,003 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/SearchScreen.js
+2025-10-22 08:29:26,188 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/OrderHistoryScreen.js
+2025-10-22 08:29:26,393 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/MapScreen.js
+2025-10-22 08:29:26,572 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/CartScreen.js
+2025-10-22 08:29:26,747 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/SigninScreen.js
+2025-10-22 08:29:26,945 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/ShippingAddressScreen.js
+2025-10-22 08:29:27,128 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/OrderListScreen.js
+2025-10-22 08:29:27,324 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/DashboardScreen.js
+2025-10-22 08:29:27,530 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/OrderScreen.js
+2025-10-22 08:29:27,733 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/index.css
+2025-10-22 08:29:27,960 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/package.json
+2025-10-22 08:29:28,135 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/README.md
+2025-10-22 08:29:28,320 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/jsconfig.json
+2025-10-22 08:29:28,504 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/public/index.html
+2025-10-22 08:29:28,704 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/public/robots.txt
+2025-10-22 08:29:28,927 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/public/manifest.json
+2025-10-22 08:29:29,136 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/backend/routers/orderRouter.js
+2025-10-22 08:29:29,343 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/backend/routers/uploadRouter.js
+2025-10-22 08:29:29,522 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/backend/routers/productRouter.js
+2025-10-22 08:29:29,692 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/backend/routers/userRouter.js
+2025-10-22 08:29:32,659 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 290, Duration: 0ms
+2025-10-22 08:29:32,965 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 307ms
+2025-10-22 08:29:33,445 - Knowledge - INFO - Progress: 42.9% | Files: 30/70 | Rate: 0.52 files/sec | Queue: 0
+2025-10-22 08:29:36,897 - Knowledge - INFO - [LLM_CALL] Completed: ProductListScreen.js:chunk1, Duration: 14311ms, PromptTokens: 45712, CompletionTokens: 6340, Cost: $0.00000
+2025-10-22 08:29:37,088 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/ProductListScreen.js
+2025-10-22 08:29:37,446 - Knowledge - INFO - [LLM_CALL] Completed: UserEditScreen.js:chunk1, Duration: 19098ms, PromptTokens: 48080, CompletionTokens: 6651, Cost: $0.00000
+2025-10-22 08:29:37,648 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/UserEditScreen.js
+2025-10-22 08:29:38,138 - Knowledge - INFO - [LLM_CALL] Completed: ProductScreen.js:chunk1, Duration: 11611ms, PromptTokens: 51924, CompletionTokens: 7029, Cost: $0.00000
+2025-10-22 08:29:38,353 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/ProductScreen.js
+2025-10-22 08:29:39,003 - Knowledge - INFO - [LLM_CALL] Completed: orderActions.js:chunk1, Duration: 31872ms, PromptTokens: 55418, CompletionTokens: 7508, Cost: $0.00000
+2025-10-22 08:29:39,219 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/actions/orderActions.js
+2025-10-22 08:29:40,028 - Knowledge - INFO - [LLM_CALL] Completed: ChatBox.js:chunk1, Duration: 36051ms, PromptTokens: 57642, CompletionTokens: 7726, Cost: $0.00000
+2025-10-22 08:29:40,258 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/ChatBox.js
+2025-10-22 08:29:45,153 - Knowledge - INFO - [LLM_CALL] Completed: store.js:chunk1, Duration: 44493ms, PromptTokens: 59542, CompletionTokens: 8008, Cost: $0.00000
+2025-10-22 08:29:45,383 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/store.js
+2025-10-22 08:29:45,669 - Knowledge - INFO - [LLM_CALL] Completed: SellerScreen.js:chunk1, Duration: 18310ms, PromptTokens: 61490, CompletionTokens: 8295, Cost: $0.00000
+2025-10-22 08:29:45,843 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/SellerScreen.js
+2025-10-22 08:29:46,487 - Knowledge - INFO - [LLM_CALL] Completed: productActions.js:chunk1, Duration: 37727ms, PromptTokens: 64424, CompletionTokens: 8746, Cost: $0.00000
+2025-10-22 08:29:46,684 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/actions/productActions.js
+2025-10-22 08:29:47,003 - Knowledge - INFO - [LLM_CALL] Completed: SupportScreen.js:chunk1, Duration: 25880ms, PromptTokens: 67750, CompletionTokens: 9073, Cost: $0.00000
+2025-10-22 08:29:47,178 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/SupportScreen.js
+2025-10-22 08:29:48,305 - Knowledge - INFO - [LLM_CALL] Completed: App.js:chunk1, Duration: 46048ms, PromptTokens: 72700, CompletionTokens: 9484, Cost: $0.00000
+2025-10-22 08:29:48,551 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/App.js
+2025-10-22 08:29:48,837 - Knowledge - INFO - [LLM_CALL] Completed: PlaceOrderScreen.js:chunk1, Duration: 23168ms, PromptTokens: 75608, CompletionTokens: 9777, Cost: $0.00000
+2025-10-22 08:29:49,064 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/PlaceOrderScreen.js
+2025-10-22 08:29:49,601 - Knowledge - INFO - [LLM_CALL] Completed: productReducers.js:chunk1, Duration: 34346ms, PromptTokens: 77996, CompletionTokens: 10228, Cost: $0.00000
+2025-10-22 08:29:49,781 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/reducers/productReducers.js
+2025-10-22 08:29:50,189 - Knowledge - INFO - [LLM_CALL] Completed: ProductEditScreen.js:chunk1, Duration: 22031ms, PromptTokens: 81496, CompletionTokens: 10563, Cost: $0.00000
+2025-10-22 08:29:50,418 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/ProductEditScreen.js
+2025-10-22 08:29:50,726 - Knowledge - INFO - [LLM_CALL] Completed: ProfileScreen.js:chunk1, Duration: 25847ms, PromptTokens: 84512, CompletionTokens: 10840, Cost: $0.00000
+2025-10-22 08:29:50,938 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/ProfileScreen.js
+2025-10-22 08:29:51,672 - Knowledge - INFO - [LLM_CALL] Completed: RegisterScreen.js:chunk1, Duration: 31832ms, PromptTokens: 86674, CompletionTokens: 11145, Cost: $0.00000
+2025-10-22 08:29:51,890 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/RegisterScreen.js
+2025-10-22 08:29:52,853 - Knowledge - INFO - [LLM_CALL] Completed: HomeScreen.js:chunk1, Duration: 29417ms, PromptTokens: 88484, CompletionTokens: 11501, Cost: $0.00000
+2025-10-22 08:29:53,063 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/HomeScreen.js
+2025-10-22 08:29:53,398 - Knowledge - INFO - [LLM_CALL] Completed: UserListScreen.js:chunk1, Duration: 24427ms, PromptTokens: 90478, CompletionTokens: 11803, Cost: $0.00000
+2025-10-22 08:29:53,577 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/UserListScreen.js
+2025-10-22 08:29:54,684 - Knowledge - INFO - [LLM_CALL] Completed: orderReducers.js:chunk1, Duration: 42639ms, PromptTokens: 93006, CompletionTokens: 12637, Cost: $0.00000
+2025-10-22 08:29:54,914 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/reducers/orderReducers.js
+2025-10-22 08:29:55,286 - Knowledge - INFO - [LLM_CALL] Completed: userActions.js:chunk1, Duration: 45364ms, PromptTokens: 96498, CompletionTokens: 13210, Cost: $0.00000
+2025-10-22 08:29:55,500 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/actions/userActions.js
+2025-10-22 08:29:56,472 - Knowledge - INFO - [LLM_CALL] Completed: userReducers.js:chunk1, Duration: 39701ms, PromptTokens: 99158, CompletionTokens: 14071, Cost: $0.00000
+2025-10-22 08:29:56,632 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/reducers/userReducers.js
+2025-10-22 08:29:57,094 - Knowledge - INFO - [LLM_CALL] Completed: serviceWorker.js:chunk1, Duration: 51537ms, PromptTokens: 102094, CompletionTokens: 14446, Cost: $0.00000
+2025-10-22 08:29:57,287 - Knowledge - INFO - done ingest for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/serviceWorker.js
+2025-10-22 08:29:57,821 - Knowledge - INFO - Processing batch of 40 files
+2025-10-22 08:29:58,014 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/store.js
+2025-10-22 08:29:58,234 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/utils.js
+2025-10-22 08:29:58,427 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/App.js
+2025-10-22 08:29:58,650 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/CheckoutSteps.js
+2025-10-22 08:29:58,880 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/Rating.js
+2025-10-22 08:29:59,089 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/ChatBox.js
+2025-10-22 08:29:59,317 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/Product.js
+2025-10-22 08:29:59,537 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/LoadingBox.js
+2025-10-22 08:29:59,708 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/SearchBox.js
+2025-10-22 08:29:59,921 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/SellerRoute.js
+2025-10-22 08:30:00,117 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/MessageBox.js
+2025-10-22 08:30:00,325 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/PrivateRoute.js
+2025-10-22 08:30:00,529 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/components/AdminRoute.js
+2025-10-22 08:30:00,724 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/serviceWorker.js
+2025-10-22 08:30:00,919 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/actions/orderActions.js
+2025-10-22 08:30:01,113 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/actions/cartActions.js
+2025-10-22 08:30:01,303 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/actions/productActions.js
+2025-10-22 08:30:01,489 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/actions/userActions.js
+2025-10-22 08:30:01,682 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/data.js
+2025-10-22 08:30:01,937 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/constants/orderConstants.js
+2025-10-22 08:30:02,122 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/constants/cartConstants.js
+2025-10-22 08:30:02,318 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/constants/productConstants.js
+2025-10-22 08:30:02,534 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/constants/userConstants.js
+2025-10-22 08:30:02,723 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/reducers/orderReducers.js
+2025-10-22 08:30:02,964 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/reducers/cartReducers.js
+2025-10-22 08:30:03,119 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/reducers/productReducers.js
+2025-10-22 08:30:03,336 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/reducers/userReducers.js
+2025-10-22 08:30:03,545 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/index.js
+2025-10-22 08:30:03,719 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/UserEditScreen.js
+2025-10-22 08:30:03,941 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/RegisterScreen.js
+2025-10-22 08:30:04,167 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/SupportScreen.js
+2025-10-22 08:30:04,408 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/ProductListScreen.js
+2025-10-22 08:30:04,592 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/HomeScreen.js
+2025-10-22 08:30:04,787 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/ProfileScreen.js
+2025-10-22 08:30:04,983 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/PlaceOrderScreen.js
+2025-10-22 08:30:05,192 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/ProductScreen.js
+2025-10-22 08:30:05,396 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/SellerScreen.js
+2025-10-22 08:30:05,601 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/ProductEditScreen.js
+2025-10-22 08:30:05,813 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/PaymentMethodScreen.js
+2025-10-22 08:30:05,989 - Knowledge - INFO - process ingested knowledge for /app/data/T0031/21031/b8665rh/amazona-21031/frontend/src/screens/UserListScreen.js
+2025-10-22 08:30:09,207 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 288, Duration: 0ms
+2025-10-22 08:30:09,376 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 168ms
+2025-10-22 08:30:09,557 - Knowledge - INFO - Progress: 100.0% | Files: 70/70 | Rate: 0.75 files/sec | Queue: 0
+2025-10-22 08:30:09,777 - Knowledge - INFO - Knowledge creation complete
+2025-10-22 08:30:09,974 - Knowledge - INFO - ==================================================
+2025-10-22 08:30:10,156 - Knowledge - INFO - KNOWLEDGE GRAPH GENERATION PERFORMANCE SUMMARY
+2025-10-22 08:30:10,356 - Knowledge - INFO - ==================================================
+2025-10-22 08:30:10,553 - Knowledge - INFO - Total processing time: 94.62 seconds (1.58 minutes)
+2025-10-22 08:30:10,781 - Knowledge - INFO - Files processed: 0
+2025-10-22 08:30:11,020 - Knowledge - INFO - Processing rate: 0.00 files/second
+2025-10-22 08:30:11,256 - Knowledge - INFO - 
+[TIME_BREAKDOWN]
+2025-10-22 08:30:11,460 - Knowledge - INFO - File Reading: 0.00s (0.0%)
+2025-10-22 08:30:11,631 - Knowledge - INFO - LLM Processing: 924.38s (977.0%)
+2025-10-22 08:30:11,814 - Knowledge - INFO - MongoDB Operations: 0.00s (0.0%)
+2025-10-22 08:30:12,050 - Knowledge - INFO - Redis Operations: 0.00s (0.0%)
+2025-10-22 08:30:12,202 - Knowledge - INFO - WebSocket Communication: 0.67s (0.7%)
+2025-10-22 08:30:12,421 - Knowledge - INFO - 
+[LLM_STATS]
+2025-10-22 08:30:12,644 - Knowledge - INFO - Total LLM calls: 37
+2025-10-22 08:30:12,809 - Knowledge - INFO - Average LLM response time: 24983ms
+2025-10-22 08:30:12,964 - Knowledge - INFO - Average prompt tokens: 51959.2
+2025-10-22 08:30:13,123 - Knowledge - INFO - Average completion tokens: 6877.8
+2025-10-22 08:30:13,338 - Knowledge - INFO - Total prompt tokens: 1922490
+2025-10-22 08:30:13,521 - Knowledge - INFO - Total completion tokens: 254480
+2025-10-22 08:30:13,737 - Knowledge - INFO - Total LLM cost: $0.0000
+2025-10-22 08:30:13,903 - Knowledge - INFO - 
+[DATABASE_STATS]
+2025-10-22 08:30:14,044 - Knowledge - INFO - MongoDB operations: 0
+2025-10-22 08:30:14,229 - Knowledge - INFO - Redis operations: 0
+2025-10-22 08:30:14,389 - Knowledge - INFO - 
+[COMMUNICATION_STATS]
+2025-10-22 08:30:14,624 - Knowledge - INFO - WebSocket messages sent: 6
+2025-10-22 08:30:14,802 - Knowledge - INFO - Average message size: 144.3 bytes
+2025-10-22 08:30:15,003 - Knowledge - INFO - 
+[WORKER_STATS]
+2025-10-22 08:30:15,178 - Knowledge - INFO - 
+[FILE_TYPE_STATS]
+2025-10-22 08:30:15,380 - Knowledge - INFO - 
+[SLOWEST_FILES]
+2025-10-22 08:30:15,599 - Knowledge - INFO - ==================================================
+2025-10-22 08:30:15,799 - Knowledge - INFO - ==================================================
+2025-10-22 08:30:16,025 - Knowledge - INFO - KNOWLEDGE GRAPH GENERATION PERFORMANCE SUMMARY
+2025-10-22 08:30:16,238 - Knowledge - INFO - ==================================================
+2025-10-22 08:30:16,470 - Knowledge - INFO - Total processing time: 100.46 seconds (1.67 minutes)
+2025-10-22 08:30:16,676 - Knowledge - INFO - Files processed: 70 of 70
+2025-10-22 08:30:16,869 - Knowledge - INFO - Processing rate: 0.70 files/second
+2025-10-22 08:30:17,031 - Knowledge - INFO - WebSocket messages sent: 3
+2025-10-22 08:30:17,243 - Knowledge - INFO - MongoDB operations: 70
+2025-10-22 08:30:17,423 - Knowledge - INFO - Average MongoDB ops per file: 1.00
+2025-10-22 08:30:17,613 - Knowledge - INFO - LLM costs: $0.0160
+2025-10-22 08:30:17,808 - Knowledge - INFO - Prompt tokens: 102094
+2025-10-22 08:30:18,042 - Knowledge - INFO - Completion tokens: 14446
+2025-10-22 08:30:18,206 - Knowledge - INFO - Updating org costs, total cost: 0.015987799999999996
+2025-10-22 08:30:19,010 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 267, Duration: 0ms
+2025-10-22 08:30:19,192 - Knowledge - INFO - Saving knowledge to Redis...
+2025-10-22 08:30:19,397 - Knowledge - INFO - Knowledge saved to Redis successfully
